@@ -21,6 +21,8 @@ from .runner import StellarCliClient
 from .upgrade_simulation import simulate_upgrade
 
 
+import utils.transport
+import utils.session
 def build_parser() -> argparse.ArgumentParser:
     repo_root = Path(__file__).resolve().parents[2]
     parser = argparse.ArgumentParser(
